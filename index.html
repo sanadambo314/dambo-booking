@@ -89,6 +89,19 @@
       .wordmark { min-height: 0; padding-block: 34px; }
       .booking { min-height: 0; }
     }
+    .offers { grid-column: 1 / -1; margin-top: clamp(36px, 7vw, 88px); }
+    .offers h2, .offer h3 { font-family: Georgia, serif; font-weight: 400; line-height: 1.15; }
+    .offers h2 { margin: 0 0 24px; font-size: clamp(1.9rem, 4vw, 3.2rem); }
+    .offer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .offer { background: #fffaf3; border: 1px solid #cdbba6; padding: clamp(20px, 3vw, 32px); }
+    .offer-meta { display: flex; justify-content: space-between; gap: .75rem; color: #594637; font-size: .875rem; }
+    .offer h3 { margin: 14px 0; font-size: clamp(1.45rem, 2.4vw, 2rem); }
+    .offer h4 { margin: 20px 0 4px; font-size: .95rem; }
+    .offer p { margin: 0; max-width: none; color: inherit; }
+    .offer-intro { font-weight: 600; }
+    .offer ul { margin: 10px 0 0; padding-inline-start: 1.25rem; }
+    .offer li + li { margin-top: .35rem; }
+    @media (max-width: 900px) { .offer-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -105,6 +118,58 @@
         <h1 id="booking-heading">Book an appointment</h1>
         <p>Choose an available time and confirm your appointment in Google Calendar.</p>
         <a class="button" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ00qOB9viwA_J0b6Hwq9LnCcKZzCz6_iK69VzShiwoFyONBAOhTBxY8s71S4Zl-o-C5GpgC9ivv">View available times <span aria-hidden="true">↗</span></a>
+      </section>
+      <section class="offers" aria-labelledby="offers-heading">
+        <h2 id="offers-heading">Systems | Sound | Integration</h2>
+        <div class="offer-grid">
+        <article class="offer" aria-labelledby="offer-1">
+          <div class="offer-meta"><span>Tier 1</span><span>45 min</span></div>
+          <h3 id="offer-1">Strategic Operations Consultation</h3>
+          <p class="offer-intro">Workplace strategy for HR and operations leaders managing office growth, vendors, and hybrid work.</p>
+          <h4>What to expect</h4>
+          <p>Drawing on my experience managing high-value portfolios, EMEA office expansions and relocations, and event and catering operations through periods when headcount doubled, we’ll identify your bottlenecks and build a plan to reduce vendor costs, introduce workplace tools, clarify policies, and strengthen on-site culture.</p>
+          <h4>Before you book</h4>
+          <p>What is your biggest workplace bottleneck right now?</p>
+          <ul>
+            <li>Rapid headcount growth, office expansion, or relocation</li>
+            <li>Underused office space or challenges with hybrid work</li>
+            <li>High vendor costs or unstructured catering and event operations</li>
+            <li>Aligning workplace policies with on-site culture</li>
+          </ul>
+        </article>
+        <article class="offer" aria-labelledby="offer-2">
+          <div class="offer-meta"><span>Tier 2</span><span>30 min</span></div>
+          <h3 id="offer-2">Event Planning &amp; DJ Booking</h3>
+          <p class="offer-intro">Event planning, moderation, and DJ sets for corporate functions, luxury hospitality, and private events.</p>
+          <h4>What to expect</h4>
+          <p>We’ll talk through your vision, who’s coming, and how you want the event to sound and feel. I can handle the behind-the-scenes logistics, moderate the event, and DJ the night.</p>
+          <h4>Before you book</h4>
+          <p>What’s the event date, venue, expected guest count, and overall concept?</p>
+          <ul>
+            <li>Corporate gala, summit, workshop, or training</li>
+            <li>Luxury travel coordination</li>
+            <li>Flying dinner for private or corporate events</li>
+            <li>High-energy game night</li>
+            <li>Casual or private dinner party</li>
+          </ul>
+        </article>
+        <article class="offer" aria-labelledby="offer-3">
+          <div class="offer-meta"><span>Tier 3</span><span>30 min</span></div>
+          <h3 id="offer-3">Berlin Integration &amp; German Buddy (A1–B2)</h3>
+          <p class="offer-intro">Practise everyday German over coffee, while running errands, or through online gaming.</p>
+          <h4>What to expect</h4>
+          <p>I’ve studied German since age seven and am currently at C2 level. We can focus on casual conversation, homework, or making sense of a letter from the Finanzamt, at a pace that suits you.</p>
+          <h4>Before you book</h4>
+          <p>What would your ideal session look like?</p>
+          <ul>
+            <li>Casual coffee chat</li>
+            <li>Online gaming</li>
+            <li>Homework help</li>
+            <li>Help navigating the Jobcenter, Finanzamt, or Ausländerbehörde</li>
+            <li>Getting started with telc or Goethe exam preparation</li>
+          </ul>
+        </article>
+        </div>
       </section>
     </main>
     <footer><span>Dambo</span></footer>
