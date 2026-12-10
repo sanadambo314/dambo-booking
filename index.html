@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="View available times and book an appointment with Dambo.">
+  <meta name="theme-color" content="#f5eee4">
+  <title>Dambo | Book an appointment</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5eee4;
+      color: #2e2018;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    .layout {
+      width: min(1120px, calc(100% - 64px));
+      margin: 0 auto;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+    }
+    header, footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 18px 0;
+      font-size: .875rem;
+      color: #594637;
+    }
+    header { border-bottom: 1px solid #cdbba6; }
+    footer { border-top: 1px solid #cdbba6; }
+    .brand {
+      font: 1.65rem Georgia, serif;
+      color: #352319;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      align-items: stretch;
+      align-content: center;
+      padding: clamp(24px, 6vw, 88px) 0;
+    }
+    .wordmark {
+      display: grid;
+      place-items: center;
+      padding: clamp(20px, 4vw, 60px);
+      min-height: 320px;
+      border: 1px solid #cfb79a;
+      background: radial-gradient(ellipse at 42% 32%, #fbf5eb, #e1c8ab);
+    }
+    .wordmark img { display: block; width: 100%; height: auto; }
+    .booking {
+      display: grid;
+      align-content: center;
+      justify-items: start;
+      min-height: 420px;
+      padding: clamp(32px, 5vw, 68px);
+      background: #2f211a;
+      color: #fff6ea;
+    }
+    h1 {
+      margin: 0;
+      max-width: 10ch;
+      font: 400 clamp(2.6rem, 5.2vw, 4.9rem)/1.01 Georgia, serif;
+      letter-spacing: -.045em;
+    }
+    p { margin: 18px 0 26px; max-width: 34ch; color: #e0cbb7; }
+    .button {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .35rem 1rem;
+      min-height: 48px;
+      padding: 12px 19px;
+      border-radius: 4px;
+      background: #f0d7b6;
+      color: #2f211a;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .button:hover { background: #fff0d9; }
+    .button:focus-visible { outline: 2px solid #fff6ea; outline-offset: 5px; }
+    @media (max-width: 700px) {
+      .layout { width: calc(100% - 32px); }
+      main { grid-template-columns: minmax(0, 1fr); }
+      .wordmark { min-height: 0; padding-block: 34px; }
+      .booking { min-height: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <header>
+      <span class="brand">Dambo</span>
+      <span>Appointments</span>
+    </header>
+    <main>
+      <div class="wordmark">
+        <img src="./dambo.png" width="2172" height="724" alt="Dambo carved walnut wordmark">
+      </div>
+      <section class="booking" aria-labelledby="booking-heading">
+        <h1 id="booking-heading">Book an appointment</h1>
+        <p>Choose an available time and confirm your appointment in Google Calendar.</p>
+        <a class="button" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ00qOB9viwA_J0b6Hwq9LnCcKZzCz6_iK69VzShiwoFyONBAOhTBxY8s71S4Zl-o-C5GpgC9ivv">View available times <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+    <footer><span>Dambo</span></footer>
+  </div>
+</body>
+</html>
